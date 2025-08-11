@@ -1,0 +1,18 @@
+/* Make the body take up the full screen and center content */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh; /* full viewport height */
+    display: flex;
+    justify-content: center;  /* center horizontally */
+    align-items: center;      /* center vertically */
+    background-color: #f0f8ff; /* light blue background */
+    font-family: Arial, sans-serif;
+}
+
+/* Large centered text styling */
+h1 {
+    font-size: 3.5rem; /* large text */
+    color: #2c3e50;    /* dark blue-grey */
+    text-align: center;
+}
